@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>73090</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fad0c4, #a18cd1, #1a1a2e);
+            background-size: 400% 400%; 
+            animation: backgroundCycle 15s ease-in-out infinite;
+            font-family: 'Poppins', sans-serif; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center;
+            height: 100vh; 
+            margin: 0; 
+            overflow: hidden;
+        }
+
+        @keyframes backgroundCycle { 
+            0% { background-position: 0% 50%; } 
+            50% { background-position: 100% 50%; } 
+            100% { background-position: 0% 50%; } 
+        }
+        
+        .glass-box {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(30px); -webkit-backdrop-filter: blur(30px);
+            border: 1px solid rgba(255, 255, 255, 0.4); 
+            border-radius: 25px; 
+            padding: 60px 40px; 
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2); 
+            text-align: center;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .number {
+            color: #ffffff;
+            font-size: 3.5rem;
+            font-weight: 600;
+            letter-spacing: 5px;
+            margin: 0;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="glass-box">
+        <div class="number">73090</div>
+    </div>
+</body>
+</html>
